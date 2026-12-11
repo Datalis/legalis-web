@@ -13,8 +13,11 @@
 export const environment = {
   production: false,
   version: '1.0.1-local',
+  // Pasa por el proxy de `ng serve` (proxy.local.js), que añade x-application.
+  // Destino por defecto api-gaceta.eltoque.com; se cambia con GACETA_API_URL.
+  serverUrl: 'http://localhost:4200/gaceta-api',
   // serverUrl: 'https://api-gaceta.datalis.dev',
-  serverUrl: 'https://api-gaceta.eltoque.com',
+  // serverUrl: 'https://api-gaceta.eltoque.com',
   // Pasa por el proxy de `ng serve` (proxy.local.js), que añade token y x-application.
   elToqueApi: 'http://localhost:4200/eltoque-api',
   samiBackendUrl: 'https://web-bot.eltoque.org',

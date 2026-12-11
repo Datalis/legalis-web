@@ -28,7 +28,7 @@ export class ShareBtnComponent implements OnInit {
     {
       label: "twitter",
       url: '/',
-      icon: 'fa-twitter'
+      icon: 'fa-x-twitter'
     }
   ];
 
